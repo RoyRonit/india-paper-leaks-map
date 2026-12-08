@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-07T07:47:13Z",
+  "updated_at": "2026-12-08T18:03:42Z",
   "source": "GDELT DOC 2.0 — query: \"paper leak\" india exam sourcecountry:in",
   "items": [
+    {
+      "title": "INDIA bloc will form govt in UP : Rahul Gandhi promises jobs for UP youth , slams Govt over exam controversy",
+      "url": "http://www.calcuttanews.net/news/279488214/india-bloc-will-form-govt-in-up-rahul-gandhi-promises-jobs-for-up-youth-slams-govt-over-exam-controversy",
+      "domain": "calcuttanews.net",
+      "seendate": "20261207T114500Z",
+      "image": "https://chitra-api.kreatio.com/api/v1/wps/c64d088/4c3d6bb1-c474-4eae-b17f-473f00c3b42a/0/ANI-20261207071107-600x315.jpg"
+    },
     {
       "title": "Bihar AK - 47 firing , France riots part of SOP for cops",
       "url": "https://www.newindianexpress.com/india/2026/Nov/30/bihar-ak-47-firing-france-riots-part-of-sop-for-cops",
@@ -78,13 +85,6 @@
       "domain": "timesofindia.indiatimes.com",
       "seendate": "20260927T124500Z",
       "image": "https://static.toiimg.com/thumb/msid-134520077,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
-    },
-    {
-      "title": "CISF To Guard NTA Premises , Confidential Areas To Face Stricter Monitoring",
-      "url": "https://thenorthlines.com/cisf-to-guard-nta-premises-confidential-areas-to-face-stricter-monitoring/",
-      "domain": "thenorthlines.com",
-      "seendate": "20260927T090000Z",
-      "image": "https://thenorthlines.com/wp-content/uploads/2026/05/NTA.jpg"
     }
   ]
 }
