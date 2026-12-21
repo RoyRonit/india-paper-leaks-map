@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:25:11Z",
+  "updated_at": "2026-12-21T14:53:51Z",
   "source": "GDELT DOC 2.0 — query: \"paper leak\" india exam sourcecountry:in",
   "items": [
     {
@@ -71,20 +71,6 @@
       "domain": "livemint.com",
       "seendate": "20260928T094500Z",
       "image": "https://www.livemint.com/lm-img/img/2026/09/28/600x338/exam_fraud_ht_1790582113295_HIxN_1790582126693_qopM_8f0d0148-6ba5-483c-b90f-1e41f94894c5_AdlL.jpg"
-    },
-    {
-      "title": "NEET leak fallout : CISF to guard NTA  confidential  areas",
-      "url": "https://www.rediff.com/news/report/neet-leak-fallout-cisf-to-guard-ntas-confidential-areas/20260927.htm",
-      "domain": "rediff.com",
-      "seendate": "20260927T191500Z",
-      "image": "https://im.rediff.com/1200-630/news/2026/sep/27ntneet-row.jpg"
-    },
-    {
-      "title": "NEET leak fallout : CISF to guard NTA confidential exam areas | India News",
-      "url": "https://timesofindia.indiatimes.com/india/neet-leak-fallout-cisf-to-guard-ntas-confidential-exam-areas/articleshow/134519895.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20260927T124500Z",
-      "image": "https://static.toiimg.com/thumb/msid-134520077,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
     }
   ]
 }
