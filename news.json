@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:22:15Z",
+  "updated_at": "2026-12-23T05:47:37Z",
   "source": "GDELT DOC 2.0 — query: \"paper leak\" india exam sourcecountry:in",
   "items": [
     {
@@ -50,13 +50,6 @@
       "domain": "thehindu.com",
       "seendate": "20260930T140000Z",
       "image": "https://th-i.thgim.com/public/news/national/karnataka/xygobq/article71527446.ece/alternates/LANDSCAPE_1200/1000369892.jpg"
-    },
-    {
-      "title": "NTA exam reforms : Nilekani - led panel consults ex - ISRO chief Radhakrishnan , who led committee set up after 2024 NEET paper leak",
-      "url": "https://www.moneycontrol.com/education/nta-exam-reforms-nilekani-led-panel-consults-ex-isro-chief-radhakrishnan-who-led-committee-set-up-after-2024-neet-paper-leak-article-14040764.html",
-      "domain": "moneycontrol.com",
-      "seendate": "20260929T070000Z",
-      "image": "https://images.moneycontrol.com/static-mcnews/2022/02/pjimage-4.jpg"
     }
   ]
 }
