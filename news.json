@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:48:14Z",
+  "updated_at": "2026-12-24T05:49:52Z",
   "source": "GDELT DOC 2.0 — query: \"paper leak\" india exam sourcecountry:in",
   "items": [
     {
@@ -43,13 +43,6 @@
       "domain": "oneindia.com",
       "seendate": "20261018T143000Z",
       "image": "https://imagesvs.oneindia.com/img/2026/10/ravikishan-65011792320632.jpg"
-    },
-    {
-      "title": "Here are the big stories from Karnataka today",
-      "url": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71528186.ece",
-      "domain": "thehindu.com",
-      "seendate": "20260930T140000Z",
-      "image": "https://th-i.thgim.com/public/news/national/karnataka/xygobq/article71527446.ece/alternates/LANDSCAPE_1200/1000369892.jpg"
     }
   ]
 }
