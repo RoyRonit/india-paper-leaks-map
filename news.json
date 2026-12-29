@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-28T16:15:42Z",
+  "updated_at": "2026-12-29T01:43:42Z",
   "source": "GDELT DOC 2.0 — query: \"paper leak\" india exam sourcecountry:in",
   "items": [
+    {
+      "title": "From paper leaks to policy tweaks , education sector sees testing year",
+      "url": "https://www.tribuneindia.com/news/india/from-paper-leaks-to-policy-tweaks-education-sector-sees-testing-year/",
+      "domain": "tribuneindia.com",
+      "seendate": "20261228T214500Z",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWVmYTZmMjYwLTAyZjctMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc="
+    },
     {
       "title": "INDIA bloc will form govt in UP : Rahul Gandhi promises jobs for UP youth , slams Govt over exam controversy",
       "url": "http://www.calcuttanews.net/news/279488214/india-bloc-will-form-govt-in-up-rahul-gandhi-promises-jobs-for-up-youth-slams-govt-over-exam-controversy",
